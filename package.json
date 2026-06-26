@@ -22,11 +22,18 @@
 		"@tailwindcss/typography": "^0.5.19",
 		"@tailwindcss/vite": "^4.2.2",
 		"@types/node": "^26.0.1",
+		"daisyui": "^5.5.23",
+		"drizzle-kit": "^0.31.10",
 		"svelte": "^5.55.2",
 		"svelte-check": "^4.4.6",
 		"tailwindcss": "^4.2.2",
+		"tsx": "^4.22.4",
 		"typescript": "^6.0.2",
 		"vite": "^8.0.7",
-		"wrangler": "^4.104.0"
+		"wrangler": "^4.104.0",
+		"xlsx": "^0.18.5"
+	},
+	"dependencies": {
+		"drizzle-orm": "^0.45.2"
 	}
 }

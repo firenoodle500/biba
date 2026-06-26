@@ -1,4 +1,7 @@
 // See https://svelte.dev/docs/kit/types#app.d.ts
+
+import type { DB } from "$lib/server/db";
+
 // for information about these interfaces
 declare global {
 	namespace App {
@@ -6,6 +9,9 @@ declare global {
             env: Env;
             cf: CfProperties;
             ctx: ExecutionContext;
+        }
+        interface Locals {
+            db: DB
         }
     }
 }
