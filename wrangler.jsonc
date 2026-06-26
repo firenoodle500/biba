@@ -23,7 +23,7 @@
 		{
 			"binding": "DB",
 			"database_name": "biba_db",
-			"database_id": "6d57216a-835e-42bc-bfe4-37604b4d9ad1",
+			"database_id": "cd0b4b1c-ba8e-480d-aa56-dec11866bf66",
 			"migrations_dir": "./drizzle"
 		}
 	]
